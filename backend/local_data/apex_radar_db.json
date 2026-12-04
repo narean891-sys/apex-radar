@@ -1,0 +1,22 @@
+{
+  "users": [
+    {
+      "email": "dhanusree.gds@gmail.com",
+      "password_hash": "fd18529dcb1522336de4ee7abb95fb9f:e4dc954be716547a6d565f7de376aa32a3d5805f20ad1ea7b9d708e052e9be4a",
+      "name": "dhanu",
+      "role": "athlete",
+      "created_at": "2026-10-01T07:25:39.031462",
+      "updated_at": "2026-10-01T07:25:39.031462",
+      "age": 19,
+      "gender": "male",
+      "height": 180.0,
+      "sporting_background": "None",
+      "_id": "3cc7a11c-ee10-4a80-9c02-050fe3192888"
+    }
+  ],
+  "athletes": [],
+  "assessments": [],
+  "test_results": [],
+  "performance_profiles": [],
+  "recommendations": []
+}
