@@ -3,6 +3,7 @@ services:
     name: apex-radar-backend
     env: python
     rootDir: backend
+    plan: free
     buildCommand: pip install -r requirements.txt
     startCommand: gunicorn app:app
     envVars:
